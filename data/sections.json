@@ -3512,6 +3512,35 @@
                 "updated": "2026-11-09",
                 "snapshot": "2026-11-14"
               }
+            },
+            {
+              "name": "QAT",
+              "repo": "Yousofalali/qat",
+              "org": "SteadyWrk",
+              "status": [
+                "open_source"
+              ],
+              "license": "Apache-2.0",
+              "flags": [
+                "early_stage"
+              ],
+              "desc": "Open-source agent flight recorder and scope lock: a signed capability bounds what an agent may touch, a tamper-evident Merkle-DAG records what it did, and portable .qat-proof bundles verify and replay offline.",
+              "note": "**Caveat:** Young project (created 2026-12-20, v2.6.0); the benchmark is maintainer-run and an external audit has not been performed. The scope lock governs calls routed through it; proofs establish record integrity, not that every possible action was captured.",
+              "sources": [
+                {
+                  "label": "README",
+                  "url": "https://github.com/Yousofalali/qat"
+                },
+                {
+                  "label": "v2.6.0 release",
+                  "url": "https://github.com/Yousofalali/qat/releases/tag/v2.6.0"
+                }
+              ],
+              "metrics": {
+                "stars": 1,
+                "updated": "2026-12-27",
+                "snapshot": "2026-12-27"
+              }
             }
           ]
         },
